@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">modul5</string>
+    <style name="Theme.Modul5" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+</resources>

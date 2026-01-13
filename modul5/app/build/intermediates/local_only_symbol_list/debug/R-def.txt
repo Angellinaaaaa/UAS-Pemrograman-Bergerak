@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color white
+id btnCalculate
+id btnCircleArea
+id btnHitung
+id btnOpenBrowser
+id btnOpenSecond
+id btnParallelogramArea
+id btnReset
+id cardForm
+id cardHeader
+id cardResult
+id etAlas
+id etTinggi
+id inputRadius
+id root
+id textResult
+id tilAlas
+id tilTinggi
+id tvHasil
+id tvRumus
+id txtSecond
+layout activity_circle_area
+layout activity_jajar_genjang
+layout activity_main
+layout activity_second
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style Theme.Modul5

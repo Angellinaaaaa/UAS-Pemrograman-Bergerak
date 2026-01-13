@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-hdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\layout_activity_circle_area.xml.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\layout\\activity_circle_area.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\layout_activity_second.xml.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\layout\\activity_second.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\layout_activity_jajar_genjang.xml.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\layout\\activity_jajar_genjang.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-mdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.example.intentpraktikum.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.intentpraktikum.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-merged_res-31:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\8.2\\com.example.intentpraktikum.app-main-33:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    }
+]
