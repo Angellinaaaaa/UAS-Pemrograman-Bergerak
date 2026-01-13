@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="blue_200">#90CAF9</color>
+    <color name="blue_300">#64B5F6</color>
+    <color name="blue_700">#1976D2</color>
+    <color name="blue_900">#0D47A1</color>
+    <color name="lilac_100">#E9D5FF</color>
+    <color name="lilac_200">#D8B4FE</color>
+    <color name="lilac_400">#C084FC</color>
+    <color name="lilac_50">#F3E8FF</color>
+    <color name="lilac_600">#A855F7</color>
+    <color name="lilac_700">#9333EA</color>
+    <color name="lilac_800">#7E22CE</color>
+    <color name="lilac_900">#581C87</color>
+    <string name="app_name">modul6</string>
+    <style name="Theme.Modul6" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lilac_700</item>
+        <item name="colorPrimaryVariant">@color/lilac_900</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/lilac_900</item>
+    </style>
+</resources>

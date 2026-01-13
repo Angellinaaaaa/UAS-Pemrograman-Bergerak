@@ -1,0 +1,11 @@
+<resources>
+    <!-- Lilac palette -->
+    <color name="lilac_50">#F3E8FF</color>
+    <color name="lilac_100">#E9D5FF</color>
+    <color name="lilac_200">#D8B4FE</color>
+    <color name="lilac_400">#C084FC</color>
+    <color name="lilac_600">#A855F7</color>
+    <color name="lilac_700">#9333EA</color>
+    <color name="lilac_800">#7E22CE</color>
+    <color name="lilac_900">#581C87</color>
+</resources>
